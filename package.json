@@ -1,0 +1,35 @@
+{
+  "name": "bookshelf",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "convex:dev": "convex dev",
+    "seed": "convex run seed:seed",
+    "codegen": "convex codegen",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check:offline": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "convex": "1.51.0",
+    "next": "16.2.12",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "22.20.7",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "convex-test": "0.0.75",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.12",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vitest": "5.1.2"
+  }
+}
